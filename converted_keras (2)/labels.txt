@@ -1,0 +1,2 @@
+0 Humano
+1 HumanoIA
